@@ -921,6 +921,12 @@
 
     .modal-hero img { width: 100%; height: 100%; object-fit: cover; display: block; }
 
+    .thumb-img.paper-figure { object-fit: contain; background: #fff; }
+
+    .modal-hero.is-paper-figure { aspect-ratio: auto; background: #fff; }
+    .modal-hero.is-paper-figure::after { display: none; }
+    .modal-hero.is-paper-figure img { height: auto; max-height: 50vh; object-fit: contain; }
+
     .modal-body { padding: var(--space-6) var(--space-8) var(--space-8); position: relative; z-index: 1; }
 
     .modal-year {
@@ -1492,6 +1498,27 @@ function getDisplaySubs(p) {
   );
 }
 
+function createPaperImage(p, sub, thumbnail = false) {
+  const img = document.createElement('img');
+  const fallback = generateThumbSvg(sub);
+  img.loading = 'lazy';
+  img.alt = p.figure_source ? p.title + ' — Figure 1' : '';
+  if (thumbnail) {
+    img.className = p.image
+      ? 'thumb-img' + (p.figure_source ? ' paper-figure' : '')
+      : 'thumb-svg';
+  }
+  if (p.image) {
+    img.onerror = () => {
+      img.onerror = null;
+      if (thumbnail) img.className = 'thumb-svg';
+      img.src = fallback;
+    };
+  }
+  img.src = p.image ? encodeURI(p.image).replace(/\?/g, '%3F') : fallback;
+  return img;
+}
+
 function render() {
   const filtered = getFiltered();
   const grid = document.getElementById('paperGrid');
@@ -1505,12 +1532,6 @@ function render() {
   filtered.forEach((p, i) => {
     const dispSubs = getDisplaySubs(p);
     const thumbSub = dispSubs[0] || p._subs[0] || 'l1';
-    const hasImage = p.image && p.image.length;
-    const thumbSvg = generateThumbSvg(thumbSub);
-    const imgSrc = hasImage ? esc(encodeURI(p.image).replace(/\?/g, '%3F')) : '';
-    const thumbHtml = hasImage
-      ? `<img class="thumb-img" src="${imgSrc}" alt="" loading="lazy" onerror="this.onerror=null;this.outerHTML='<img class=\\'thumb-svg\\' src=\\'${thumbSvg}\\' alt=\\'\\' />'" />`
-      : `<img class="thumb-svg" src="${thumbSvg}" alt="" />`;
 
     const tagsHtml = dispSubs.map(s => {
       const info = Object.values(GROUPS).flatMap(g => g.subTasks).find(st => st.id === s);
@@ -1521,13 +1542,14 @@ function render() {
     card.className = 'paper-card';
     card.style.animationDelay = `${Math.min(i * 30, 400)}ms`;
     card.innerHTML = `
-      <div class="card-thumb">${thumbHtml}</div>
+      <div class="card-thumb"></div>
       <div class="card-body">
         <div class="card-year">${esc(p.year || '—')}</div>
         <div class="card-title">${esc(p.title) || 'Untitled'}</div>
         <div class="card-authors">${esc(p.authors || 'Authors not available')}</div>
         <div class="card-tags">${tagsHtml}</div>
       </div>`;
+    card.querySelector('.card-thumb').appendChild(createPaperImage(p, thumbSub, true));
     card.addEventListener('click', () => openModal(p, p._subs));
     grid.appendChild(card);
     requestAnimationFrame(() => requestAnimationFrame(() => card.classList.add('visible')));
@@ -1539,10 +1561,9 @@ function openModal(p, subs) {
   const hero = document.getElementById('modalHero');
   const thumbSub = subs[0] || 'l1';
 
-  const imgSrc = p.image ? esc(encodeURI(p.image).replace(/\?/g, '%3F')) : '';
-  hero.innerHTML = p.image
-    ? `<img src="${imgSrc}" alt="" loading="lazy" onerror="this.onerror=null;this.outerHTML='<img src=\\'${generateThumbSvg(thumbSub)}\\' alt=\\'\\' loading=\"lazy\" />'" />`
-    : `<img src="${generateThumbSvg(thumbSub)}" alt="" loading="lazy" />`;
+  hero.classList.toggle('is-paper-figure', Boolean(p.figure_source));
+
+  hero.replaceChildren(createPaperImage(p, thumbSub));
 
   document.getElementById('modalYear').textContent = p.year || '—';
   document.getElementById('modalTitle').textContent = p.title || 'Untitled';

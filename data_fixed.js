@@ -2409,6 +2409,198 @@ const papers = [
       "Conditional Visualization Synthesis"
     ],
     "authors": "RAGE-Vis Research Team, et al."
+  },
+  {
+    "title": "Chartographer: Counterfactual Chart Generation for Evaluating Vision-Language Models",
+    "image": "small.im/Chartographer Counterfactual Chart Generation for Evaluating Vision-Language Models.png",
+    "year": "2026",
+    "keywords": "Chart Question Answering, Counterfactual Charts, Chart-to-Code, Visual Reasoning, Vision-Language Models, Benchmark",
+    "abstract": "Chart question-answering (QA) benchmarks aim to pose questions that require visual reasoning to correctly answer, but models can often reach solutions through shortcuts or prior familiarity with a chart based on their own background knowledge. To strictly evaluate visual reasoning, we propose counterfactual charts where the chart-question task remains fixed, but underlying chart and the corresponding answer are varied. We introduce CHARTOGRAPHER, a framework to reverse engineer charts into executable code, validate reconstruction fidelity, generate seed-controlled counterfactual variants, and derive new answers from executable QA logic. We apply this framework to existing chart QA datasets and evaluate proprietary and open-source vision-language models (VLMs), measuring variation sensitivity and generalizability. Counterfactual charts reveal failures hidden by single-chart performance: VLMs often fail to generalize after answering the original chart correctly. We find failures are most prevalent when updated charts require novel visual reasoning pathways.",
+    "code_link": "https://github.com/compling-wat/Chartographer",
+    "doi": "https://arxiv.org/abs/2605.27311",
+    "categories": [
+      "High-level Semantic Cognition",
+      "Code-level Visualization Reconstruction"
+    ],
+    "authors": "Yifan Jiang, Dae Yon Hwang, Jesse C. Cresswell, Freda Shi",
+    "source_id": 181,
+    "figure_source": {
+      "url": "https://arxiv.org/pdf/2605.27311",
+      "page": 2,
+      "figure": 1
+    }
+  },
+  {
+    "title": "From Benchmarks to Real-World Use: Evaluating the Robustness of Vision-Language Models for Chart Understanding",
+    "image": "small.im/From Benchmarks to Real-World Use Evaluating the Robustness of Vision-Language Models for Chart Understanding.png",
+    "year": "2026",
+    "keywords": "Chart Understanding, Robustness, ROBUSTCHART360, Vision-Language Models, Visual Grounding, Benchmark",
+    "abstract": "Recent advances in large Vision-Language Models (VLMs) have led to impressive performance on chart understanding tasks. However, existing evaluations are largely limited to clean, canonical charts and do not adequately measure robustness under realistic conditions. To address this gap, we introduce ROBUSTCHART360, a comprehensive benchmark for evaluating chart understanding robustness under realistic real-world variations. ROBUSTCHART360 spans six robustness dimensions covering textual and cross-modal interference, rendering and display degradation, accessibility-oriented transformations, and visual style variation. Using this benchmark, we conduct a large-scale evaluation of 14 proprietary and open-source VLMs across 2,505 chart instances and multiple robustness conditions designed to simulate practical deployment scenarios. Our analysis on 35,070 model responses reveals that current VLMs are highly sensitive to seemingly minor variations such as low-resolution rendering, and mobile layouts, with performance dropping by as much as 33.9% under certain conditions, such as modality gap. We further find that models often over-rely on textual priors when visual and textual signals conflict, indicating weak visual grounding despite strong performance on standard benchmarks. Our findings highlight a substantial gap between benchmark accuracy and real-world robustness, motivating the development of more reliable and visually grounded multimodal systems for chart understanding. We will release our code and dataset at <redacted>.",
+    "code_link": "",
+    "doi": "https://aclanthology.org/2026.emnlp-industry.165/",
+    "categories": [
+      "High-level Semantic Cognition"
+    ],
+    "authors": "Awal Ahmed Fime, Mohammed Saidul Islam, Md Tahmid Rahman Laskar, Md Zarif Hossain, Ridwan Mahbub, Mir Tafseer Nayeem, Mizanur Rahman, Ahmed Imteaj, Enamul Hoque Prince",
+    "source_id": 182,
+    "figure_source": {
+      "url": "https://aclanthology.org/2026.emnlp-industry.165.pdf",
+      "page": 2,
+      "figure": 1
+    }
+  },
+  {
+    "title": "Chart-Supported or Model-Supplied? Examining MLLM-Generated Claims for Accessible Visualization",
+    "image": "small.im/Chart-Supported or Model-Supplied Examining MLLM-Generated Claims for Accessible Visualization.png",
+    "year": "2026",
+    "keywords": "Accessible Visualization, Multimodal Large Language Models, Visualization Descriptions, Semantic Context, Visual Grounding",
+    "abstract": "Multimodal large language models (MLLMs) can connect visualization patterns to external causes, consequences, and domain knowledge, but the evidential basis of these interpretations is often unclear. We present an exploratory study of 102 visualizations from four sources, three MLLMs, and four input conditions that vary access to the image, accessible chart context (non-image artifacts such as data tables, captions, alt text, and screen-reader structures), and withheld-context framing. Across 1,224 descriptions, we analyze model-attributed DIRECT, DERIVED, and SPECULATIVE labels and conduct an automated audit of numeric agreement. Accessible chart context shifted Gemini and GPT toward DIRECT claims and improved numeric agreement for some models. Adding the image to the full context did not yield a consistent numeric benefit, and the withheld-context prompt did not reliably increase cautious language. The prompt-defined Real-World Significance section remained predominantly SPECULATIVE. These results motivate accessible description systems that distinguish claims supported by supplied evidence from model-supplied interpretation.",
+    "code_link": "https://github.com/elizaan/accessibility-semantic-context-text-generation",
+    "doi": "https://arxiv.org/abs/2607.25021",
+    "categories": [
+      "High-level Semantic Cognition"
+    ],
+    "authors": "Ishrat Jahan Eliza, Md Dilshadur Rahman",
+    "source_id": 183,
+    "figure_source": {
+      "url": "https://arxiv.org/pdf/2607.25021",
+      "page": 1,
+      "figure": 1
+    }
+  },
+  {
+    "title": "VisEditBench: Can Vision-Language Models Edit Visualization Code from Multimodal Feedback?",
+    "image": "small.im/VisEditBench Can Vision-Language Models Edit Visualization Code from Multimodal Feedback.png",
+    "year": "2026",
+    "keywords": "Visualization Code Editing, Multimodal Feedback, Chart Repair, Reference-Guided Restyling, Vision-Language Models, VisEditAgent",
+    "abstract": "Vision-language models (VLMs) have shown strong capabilities in generating visualization code from textual or visual specifications. However, real-world visualization authoring is inherently iterative: users frequently revise existing visualizations to repair flawed charts or adapt them to desired styles. Existing benchmarks primarily evaluate generation from scratch, leaving visualization code editing from multimodal feedback largely unexplored. We introduce VisEditBench, a benchmark of 1,395 human-annotated visualization code-editing tasks grounded in realistic visualization workflows and failure cases. VisEditBench covers two practical settings: feedback-guided repair, where models revise visualization code using buggy or marked charts together with textual feedback, and reference-guided restyling, where models modify code to match a target chart image. Evaluating 20 state-of-the-art VLMs reveals that visualization code editing remains challenging: Claude-4.6-Sonnet achieves the best overall pass rate of 74.46%, while most open-source models remain below 50%. Performance is particularly weak on visually grounded style adaptation, where Claude-4.6-Sonnet achieves only 55.71%. To establish a strong baseline, we further propose VisEditAgent, a render-grounded editing framework that iteratively generates, executes, validates, and refines candidate edits. Built on GPT-4o, VisEditAgent improves overall pass rate from 55.75% to 67.99%, demonstrating the importance of render-grounded feedback for faithful visualization editing. We will release VisEditBench at https://github.com/vis-nlp/VisEditBench.",
+    "code_link": "https://github.com/vis-nlp/VisEditBench",
+    "doi": "https://arxiv.org/abs/2608.10408",
+    "categories": [
+      "Conditional Visualization Synthesis"
+    ],
+    "authors": "Mizanur Rahman, Arshia Azimlu, Shadikur Rahman, Md Tahmid Rahman Laskar, Amran Bhuiyan, Shafiq Joty, Enamul Hoque Prince",
+    "source_id": 184,
+    "figure_source": {
+      "url": "https://arxiv.org/pdf/2608.10408",
+      "page": 1,
+      "figure": 1
+    }
+  },
+  {
+    "title": "The CAPED Framework: Characterizing User Skills in Chart Authoring through the Lens of Tasks and Tools",
+    "image": "small.im/The CAPED Framework Characterizing User Skills in Chart Authoring through the Lens of Tasks and Tools.png",
+    "year": "2026",
+    "keywords": "Skill, Chart Authoring, CAPED Framework, Authoring Tasks, Visualization Tools",
+    "abstract": "In this paper, we introduce a new framework for characterizing the user skills required for chart authoring. Despite growing attention to authoring systems, we lack a conceptual framework that characterizes the diverse and multifaceted skills involved and helps identify opportunities for system design and development. Our initial investigation revealed that skill is a complex and elusive concept, and that existing theories on skills from other disciplines are too high-level to capture the importance of tasks and tools in data visualizations. To address this gap, we formulate the CAPED framework that characterizes skill as the ability to create a chart involving five dimensions pertinent to tasks and tools: input data, output chart, paradigm, abstraction, and expression. We demonstrate the framework’s descriptive power by highlighting different skills involved in similar authoring situations and identifying the types of knowledge associated with chart authoring. We further present examples illustrating how the framework can be used to identify new research opportunities in supporting users with varying skills.",
+    "code_link": "",
+    "doi": "https://arxiv.org/abs/2610.34652",
+    "categories": [
+      "Conditional Visualization Synthesis"
+    ],
+    "authors": "Bongshin Lee, Zhicheng Liu, John Thompson, Chenglong Wang",
+    "source_id": 185,
+    "figure_source": {
+      "url": "https://arxiv.org/pdf/2610.34652",
+      "page": 1,
+      "figure": 1
+    }
+  },
+  {
+    "title": "InsightToast: Proactive Information Retrieval & Glanceable Visualization in the Side Channel of Data-Rich Meetings",
+    "image": "small.im/InsightToast Proactive Information Retrieval & Glanceable Visualization in the Side Channel of Data-Rich Meetings.png",
+    "year": "2026",
+    "keywords": "Meeting and Decision Support, Retrieval-Augmented Generation, Visualization, Natural Language Interaction, Proactive AI",
+    "abstract": "Missing institutional context during meetings can impede effective participation. Retrieving relevant information, often scattered across heterogeneous internal and external sources, requires costly task-switching that disrupts both individual focus and collective conversational flow, particularly detrimental during cognitively demanding tasks such as decision-making. We introduce InsightToast, a mixed-initiative application that monitors verbal discourse in real time, identifies topics and informational needs as they emerge, and proactively retrieves relevant information through a multi-agent large language model (LLM)-based pipeline integrating retrieval-augmented generation (RAG) to produce source-grounded insights as succinct text and glanceable interactive charts, delivered through a peripheral interface as ephemeral toasts in the conversation’s side channel. To demonstrate the potential for yielding serendipitous insights, we showcase a usage scenario involving a knowledge base of legislative documents as the meeting’s context. We then report on a comparative study (N = 16), in which participants arrived at informed policy decisions while maintaining natural conversation flow.",
+    "code_link": "https://github.com/ubixgroup/InsightToast",
+    "doi": "https://arxiv.org/abs/2608.31115",
+    "categories": [
+      "Multimodal Interaction Perception",
+      "Visualization Recommendation"
+    ],
+    "authors": "Mohammad Abolnejadian, Matthew Brehmer",
+    "source_id": 186,
+    "figure_source": {
+      "url": "https://dl.acm.org/doi/epdf/10.1145/3830398.3830522",
+      "page": 1,
+      "figure": 1
+    }
+  },
+  {
+    "title": "Exploring LLM Agent Designs and Interaction Modalities for Scientific Visualization",
+    "image": "small.im/Exploring LLM Agent Designs and Interaction Modalities for Scientific Visualization.png",
+    "year": "2026",
+    "keywords": "Scientific Visualization, LLM Agents, Interaction Modalities, Evaluation, Persistent Memory, ParaView",
+    "abstract": "This paper examines how large language model (LLM) agents perform on scientific visualization (SciVis) tasks that require generating visualization workflows from natural-language instructions. We compare three representative agent designs—domain-specific agents with structured tool use, computer-use agents, and general-purpose coding agents—across 15 benchmark tasks, evaluating visualization quality, efficiency, robustness, computational cost, and the impact of persistent memory. We further study interaction modalities, including code scripts, model context protocol (MCP) or API calls, command-line interfaces (CLI), and graphical user interfaces (GUI). Our goal is to characterize the tradeoffs among representative SciVis agent configurations used in practice. The results reveal clear tradeoffs across agent designs and interaction modalities. General-purpose coding agents achieve the highest task success rates but incur greater computational cost, whereas domain-specific agents are more efficient and stable but less flexible. Computer-use agents perform well on individual operations but struggle with multi-step workflows. Across both CLI- and GUI-based settings, persistent memory improves performance over repeated trials, but its effectiveness depends on the interaction mode and the quality of feedback. These findings suggest that future SciVis systems should combine structured tool use, interactive capabilities, and adaptive memory mechanisms to balance performance, robustness, and flexibility.",
+    "code_link": "",
+    "doi": "https://arxiv.org/abs/2604.27996",
+    "categories": [
+      "Multimodal Interaction Perception"
+    ],
+    "authors": "Jackson E. Vonderhorst, Kuangshi Ai, Haichao Miao, Shusen Liu, Chaoli Wang",
+    "source_id": 187,
+    "figure_source": {
+      "url": "https://arxiv.org/pdf/2604.27996",
+      "page": 2,
+      "figure": 1
+    }
+  },
+  {
+    "title": "Touching or Chatting: The Utility of LLMs and Tactile Charts for Learning about Complex Chart Types by BLV Individuals",
+    "image": "small.im/Touching or Chatting The Utility of LLMs and Tactile Charts for Learning about Complex Chart Types by BLV Individuals.png",
+    "year": "2026",
+    "keywords": "Accessibility, Tactile Representations, LLMs, Blind and Low-Vision, Chart-Type Learning",
+    "abstract": "Visualizations are central to communicating data, yet blind and low-vision (BLV) people often lack support for understanding chart types—knowledge that is essential for interpreting new visualizations and collaborating with sighted peers. Prior work found that BLV individuals viewed example tactile charts as more helpful than text-only approaches and preferred them for learning advanced chart types, particularly for understanding spatial layouts and shapes. Meanwhile, large language models (LLMs) are increasingly used by BLV individuals for chart explanation and question answering (QA), but have been studied primarily for dataset exploration rather than chart-type learning. Existing LLM-based chart QA also shows that users frequently ask about layout and structure, yet struggle with spatial concepts and misdirect questions when mental models are weak. We investigate how LLMs influence chart-type learning and whether tactile learning improves subsequent LLM-supported exploration. We extend our tactile chart learning tools with an LLM chatbot that provides interactive explanations and supports follow-up questions. In an interview study with 12 BLV participants, we compare two learning formats: (1) a tactile chart, a textual explanation, and an LLM chatbot; and (2) a textual explanation and an LLM chatbot. The learning phase was followed by exploration of an unfamiliar dataset using alt text and an LLM. Thematic analysis shows that tactile templates support BLV participants’ formation of chart-type mental models, which scaffolds subsequent LLM-mediated data exploration. Text+LLM explanations without tactile support show weaknesses for spatial-reasoning tasks.",
+    "code_link": "https://github.com/visdesignlab/tactile-and-LLM-revisit",
+    "doi": "https://arxiv.org/abs/2607.23065",
+    "categories": [
+      "Multimodal Interaction Perception"
+    ],
+    "authors": "Tingying He, Maggie McCracken, Daniel Hajas, Sarah Creem-Regehr, Alexander Lex",
+    "source_id": 188,
+    "figure_source": {
+      "url": "https://arxiv.org/pdf/2607.23065",
+      "page": 1,
+      "figure": 1
+    }
+  },
+  {
+    "title": "VisPuzzle: Task-Aware Composite Visualization Construction",
+    "image": "small.im/VisPuzzle Task-Aware Composite Visualization Construction.png",
+    "year": "2026",
+    "keywords": "Monte Carlo Graph Search, Data-Driven and Task-Aware Visualization, Composite Visualization, Visualization Composition",
+    "abstract": "Compositing multiple visualizations into a coherent whole remains challenging due to the vast design space and the need to balance the coverage of task-relevant data insights (e.g., trends and outliers), perceptual clarity, and aesthetic quality. In this paper, we present VISPUZZLE, a task-aware method that formulates visualization composition as a stepwise search problem over a composition graph. In this graph, nodes represent either data composition operations (e.g., union, join) or visual composition operations that determine component relationships, spatial arrangements, or component proportions, and edges encode feasible transitions between operations. We employ Monte Carlo Graph Search to efficiently identify high-quality composition candidates from this graph, guided by a reward function that balances task relevance, perceptual effectiveness, and aesthetic coherence. A use case and a user study show that the top-ranked candidates produced by VISPUZZLE align closely with human judgments of composition quality, demonstrating its utility in supporting principled and scalable visualization composition.",
+    "code_link": "https://github.com/vispuzzle/vispuzzle",
+    "doi": "https://arxiv.org/abs/2608.11635",
+    "categories": [
+      "Visualization Recommendation"
+    ],
+    "authors": "Zheng Wang, Zhiyang Shen, Lingyun Yu, Shixia Liu",
+    "source_id": 189,
+    "figure_source": {
+      "url": "https://arxiv.org/pdf/2608.11635",
+      "page": 1,
+      "figure": 1
+    }
+  },
+  {
+    "title": "Juicy Interactive Visualization: Evaluating How Excessive Feedback Design Shapes Visualization Engagement",
+    "image": "small.im/Juicy Interactive Visualization Evaluating How Excessive Feedback Design Shapes Visualization Engagement.png",
+    "year": "2026",
+    "keywords": "Interactive Visualization, Feedback Design, Juiciness, User Engagement",
+    "abstract": "Visualization research has long examined embellishment and animation, while the design of rich interaction-contingent feedback remains under-articulated as a systematic design space. We introduce JuicyVIS, a theory-informed operationalization of juicy feedback for interactive visualization that translates ideas from game studies into a visualization-centered framework. JuicyVIS introduces three dimensions, interaction type, feedback timing, and feedback intensity, which we explore through 26 controlled prototypes, grounded in established visualization interaction categories and prior work on juicy feedback in games. We evaluate the juicy design space through three exploratory mixed-methods online studies. Results show that juicy feedback was consistently associated with higher engagement and aesthetic experience, while the clearest gains came from post-interaction feedback, not, for example, by simply increasing intensity. We discuss how juicy feedback can be thought of as a design material in visualizations, shaping how visualization interactions feel, how action consequences are perceived, and how users remain engaged with data representations.",
+    "code_link": "https://github.com/revisit-games/juicyvis",
+    "doi": "https://arxiv.org/abs/2610.08681",
+    "categories": [
+      "Interaction Generation and Recommendation"
+    ],
+    "authors": "Shano Liang, Max Chen, Lane Harrison",
+    "source_id": 190,
+    "figure_source": {
+      "url": "https://arxiv.org/pdf/2610.08681",
+      "page": 1,
+      "figure": 1
+    }
   }
 
 ];
