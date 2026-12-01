@@ -2601,6 +2601,121 @@ const papers = [
       "page": 1,
       "figure": 1
     }
+  },
+  {
+    "title": "DARE: An Explainable AI-visualization Framework for Ill-defined Decision Making",
+    "image": "small.im/DARE An Explainable AI-visualization Framework for Ill-defined Decision Making.png",
+    "year": "2026",
+    "keywords": "Explainable AI, Human-Centered AI, Responsible AI, Visual Analytics, Ill-Defined Decision Making, DARE, Hybrid Intelligence",
+    "abstract": "Real-world decision making often unfolds in fluid, uncertain, and ill-defined contexts where objectives shift, data are incomplete, and non-quantifiable factors such as social values, ethics, and institutional constraints play critical roles. Conventional AI and decision-support systems assume fixed criteria and stable data, leaving these contexts underserved. Building on an interdisciplinary definition of decision making attentive to its ill-defined forms, we introduce DARE, an explainable AI and visualization framework that complements the FAIR data principles with the DARE principles: Deliberation, Agency, Resilience, and Empathy, which emphasize dialogue, human control, adaptability, and human sensitivity in design. DARE conceptualizes decision making as an iterative alignment of human-defined criteria with algorithmic representations through which decision structure gradually emerges. We revisit existing AI paradigms through this lens and illustrate how weak supervision and concept-based modeling exemplify this process by connecting heuristic human reasoning to interpretable model concepts. Input visualization serves as the expressive layer that captures evolving, qualitative, and uncertain reasoning through interaction, allowing humans to externalize and refine decision logic before formalization. Explainability in DARE arises not from post-hoc justification but from the continuous visibility of how human and algorithmic reasoning co-develop. Uncertainty is treated as an inherent dimension of deliberation, something to represent, navigate, and learn from within the decision process, while human and algorithmic heuristics are regarded not as truths or biases but as evolving hypotheses to examine and refine through interaction. Together, these elements support human–AI decision making that remains transparent, adaptable, and grounded in human judgment across value-laden and ill-defined contexts.",
+    "code_link": "",
+    "doi": "https://doi.org/10.1109/TVCG.2026.3701110",
+    "categories": [
+      "Interaction Generation and Recommendation"
+    ],
+    "authors": "Angelos Chatzimparmpas, Evanthia Dimara",
+    "source_id": 191,
+    "figure_source": {
+      "url": "https://doi.org/10.1109/TVCG.2026.3701110",
+      "page": 7,
+      "figure": 1
+    }
+  },
+  {
+    "title": "Automating the Path: An R&D Agenda for Human-Centered AI and Visualization",
+    "image": "small.im/Automating the Path An R&D Agenda for Human-Centered AI and Visualization.png",
+    "year": "2025",
+    "keywords": "Human-Centered AI, Visualization, Visual Analytics, Sensemaking, Research Agenda, AI Capabilities",
+    "abstract": "The emergence of generative AI, large language models, and foundation models is fundamentally reshaping computer science, and visualization and visual analytics are no exception. We present a systematic framework for understanding how human-centered AI (HCAI) can transform the visualization discipline. Our framework maps four key HCAI tool capabilities—amplify, augment, empower, and enhance—onto the four phases of visual sensemaking: view, explore, schematize, and report. For each combination, we review existing tools, envision future possibilities, identify challenges and pitfalls, and examine ethical considerations. This design space can serve as an R&D agenda for both visualization researchers and practitioners to integrate AI into their work as well as understanding how visualization can support HCAI research.",
+    "code_link": "",
+    "doi": "https://arxiv.org/abs/2504.07529",
+    "categories": [
+      "Interaction Generation and Recommendation"
+    ],
+    "authors": "Niklas Elmqvist, Clemens Nylandsted Klokmose",
+    "source_id": 192,
+    "figure_source": {
+      "url": "https://arxiv.org/pdf/2504.07529",
+      "page": 3,
+      "table": 1
+    }
+  },
+  {
+    "title": "Multimodal Data Comprehension: Understanding How Visual-Textual Chains of Information Influence Data Interpretation",
+    "image": "small.im/Multimodal Data Comprehension Understanding How Visual-Textual Chains of Information Influence Data Interpretation.png",
+    "year": "2026",
+    "keywords": "Data Comprehension, Narrative Visualization, Framing Effect, Priming, Cognition, Multimodal, Communication",
+    "abstract": "Visualizations and text often work together to support effective data communication. Despite this common paradigm, we know little about how the interplay of these modalities affects people’s data comprehension. We present a novel experimental paradigm to investigate multimodal data comprehension—the process of people comprehending information from multimodal visual and textual data—across both crowdsourced and think-aloud environments. Our methodology employs two sequential chains for presenting multimodal information—a visualization-first chain and a text-first chain—asking people to describe the data presented iteratively. By comparing how people’s data comprehension changes across the chain, we can assess the information contribution of each modality and how they shape subsequent comprehension. We found that the visualization-first chain facilitates exploratory comprehension with hypothesis-driven discovery, whereas the text-first chain yields confirmatory comprehension akin to framing effects where visualizations serve to reinforce and confirm observations drawn from text. Our findings provide empirical insights into multimodal information integration, with implications for designing more effective data-driven communication.",
+    "code_link": "",
+    "doi": "https://arxiv.org/abs/2607.23489",
+    "categories": [
+      "High-level Semantic Cognition"
+    ],
+    "authors": "Arran Zeyu Wang, Fuling Sun, Danielle Albers Szafir",
+    "source_id": 193,
+    "figure_source": {
+      "url": "https://arxiv.org/pdf/2607.23489",
+      "page": 1,
+      "figure": 1
+    }
+  },
+  {
+    "title": "MLLM Perception of Color-Encoded Scalar Fields Reveals Model-Dependent Inversion of Chain-of-Thought",
+    "image": "small.im/MLLM Perception of Color-Encoded Scalar Fields Reveals Model-Dependent Inversion of Chain-of-Thought.png",
+    "year": "2026",
+    "keywords": "Continuous Colormaps, Color-Encoded Scalar Fields, Graphical Perception, Multimodal Large Language Models, Chain-of-Thought, Fine-Tuning",
+    "abstract": "Color-encoded scalar field visualizations are fundamental to scientific data analysis, yet their interpretation depends critically on both data characteristics and colormap design. While multimodal large language models (MLLMs) have emerged as promising tools for visualization tasks, their ability to comprehend and interpret scalar field visualizations remains largely unexplored. We investigate how effectively MLLMs perceive these visualizations without direct access to the underlying data values, focusing on two graphical perception tasks: value identification and gradient comparison. Building on the well-established two-step human perception workflow—legend understanding and linking legend to visualization—we develop a structured prompting framework for MLLM perception workflows and implement it through both decomposed-step and chain-of-thought (CoT) prompting strategies across five state-of-the-art MLLMs, alongside fine-tuning techniques for model adaptation. Our results reveal a model-dependent interaction between prompting and model capacity: CoT prompting benefits weaker models (e.g., reducing Task 2 error by up to 21.5%) but degrades stronger ones (relative error increases of up to 84.76% on Task 1 for the strongest models we tested), while fine-tuning yields consistent improvements (up to a 43.80% relative error reduction across both tasks). Our work bridges human and machine perception workflows, demonstrating the promising potential of leveraging MLLMs to understand graphical perception while highlighting the need for model-aware prompting strategies in visualization perception.",
+    "code_link": "https://osf.io/y4pgm/",
+    "doi": "https://sdu-chuck.github.io/mllm-perception-VIS-2026-/assets/paper.pdf",
+    "categories": [
+      "Low-level Information Perception"
+    ],
+    "authors": "Minyi Liu, Yue Zhao, Xiaoyang Song, Shufan Qian, Yulong Bian, Qiong Zeng",
+    "source_id": 194,
+    "figure_source": {
+      "url": "https://sdu-chuck.github.io/mllm-perception-VIS-2026-/assets/paper.pdf",
+      "page": 1,
+      "figure": 1
+    }
+  },
+  {
+    "title": "ChartFI: Benchmarking Faithfulness and Insightfulness of Chart Descriptions from Multimodal Large Language Models",
+    "image": "small.im/ChartFI Benchmarking Faithfulness and Insightfulness of Chart Descriptions from Multimodal Large Language Models.png",
+    "year": "2026",
+    "keywords": "Chart Description, Evaluation Metric, Benchmark, Multimodal Large Language Models, Faithfulness, Insightfulness",
+    "abstract": "Chart descriptions are essential for accessibility, cross-modal retrieval, and assisting readers in extracting insights from complex visualizations. As multimodal large language models (MLLMs) are increasingly adopted for automated chart description generation, a critical question arises: how faithfully and insightfully do these models actually describe charts? Current benchmarks fall short on two fronts: existing datasets consist of simple, homogeneous charts paired with shallow, fact-enumerating descriptions; and prevailing metrics fail to capture the multi-faceted nature of description quality. To address these gaps, we present the Chart Faithfulness and Insightfulness Benchmark (ChartFI-Bench). We first summarize four dimensions that characterize high-quality chart descriptions: factual accuracy, salient feature emphasis, domain-informed guidance, and chart–text complementarity. Guided by these dimensions, we construct a high-quality benchmark comprising 896 chart–description pairs, which feature visually complex charts and semantically rich descriptions. Furthermore, we design four aligned evaluation metrics—Faithfulness, Coverage, Informativeness, and Acuity—to systematically assess the quality of descriptions across these dimensions. Experiments conducted on mainstream MLLMs demonstrate the effectiveness of the proposed framework and reveal common weaknesses among existing models.",
+    "code_link": "https://github.com/wangfen01/ChartFI",
+    "doi": "https://arxiv.org/abs/2605.23694",
+    "categories": [
+      "High-level Semantic Cognition"
+    ],
+    "authors": "Fen Wang, Zekai Shao, Qiman Kang, Chunran Hu, Zhixuan Zhang, Lexu Xie, Chao Liu, Siming Chen",
+    "source_id": 195,
+    "figure_source": {
+      "url": "https://arxiv.org/pdf/2605.23694",
+      "page": 4,
+      "figure": 1
+    }
+  },
+  {
+    "title": "Chart2SVG: Editable SVG Generation from Raster Chart Images",
+    "image": "small.im/Chart2SVG Editable SVG Generation from Raster Chart Images.png",
+    "year": "2026",
+    "keywords": "Chart Reverse Engineering, Scalable Vector Graphics, Vision-Language Models, Chart Editing, Chart Structure Graph, Beagle+",
+    "abstract": "We present Chart2SVG, a multimodal large language model that converts static raster charts into structurally organized, semantically enriched SVGs that support programmatic editing. By incorporating chart-specific semantic tokens into a vision-language model, Chart2SVG captures both geometric primitives and their functional roles. To support robust structural recovery, we introduce Beagle+, a dataset of 33K canonicalized and structurally distilled chart samples. Our approach combines specialized training objectives with a rendering-aware post-training phase, producing SVGs that are both visually accurate and structurally consistent. To facilitate higher-level manipulations, we construct a Chart Structure Graph (CSG) that exposes visual dependencies, enabling tasks such as interactive exploration, chart repurposing, and layout reuse. Experiments show that Chart2SVG substantially outperforms baselines in reconstruction fidelity and downstream editing utility, advancing the development of intelligent and interactive visualization tools. The code is available at https://github.com/JinningCui/Chart2SVG. The dataset is available at https://huggingface.co/datasets/syslocker/Beagle_Plus.",
+    "code_link": "https://github.com/JinningCui/Chart2SVG",
+    "doi": "https://arxiv.org/abs/2608.26544",
+    "categories": [
+      "Conditional Visualization Synthesis",
+      "Code-level Visualization Reconstruction"
+    ],
+    "authors": "Jinning Cui, Lu Chen, Haoyan Shi, Yue He, Chenglong Wang, Mengyu Zhou, Weidong Huang, Yunhai Wang",
+    "source_id": 196,
+    "figure_source": {
+      "url": "https://arxiv.org/pdf/2608.26544",
+      "page": 1,
+      "figure": 1
+    }
   }
 
 ];

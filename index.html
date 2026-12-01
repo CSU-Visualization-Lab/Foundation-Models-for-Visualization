@@ -1502,7 +1502,9 @@ function createPaperImage(p, sub, thumbnail = false) {
   const img = document.createElement('img');
   const fallback = generateThumbSvg(sub);
   img.loading = 'lazy';
-  img.alt = p.figure_source ? p.title + ' — Figure 1' : '';
+  img.alt = p.figure_source
+    ? p.title + (p.figure_source.table ? ' — Table ' + p.figure_source.table : ' — Figure ' + p.figure_source.figure)
+    : '';
   if (thumbnail) {
     img.className = p.image
       ? 'thumb-img' + (p.figure_source ? ' paper-figure' : '')
