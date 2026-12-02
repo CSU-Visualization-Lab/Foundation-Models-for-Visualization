@@ -52,7 +52,7 @@ A curated paper library for **Foundation Models for Visualization**, covering pa
 
 | #   | Paper                                                                                                                       | Year | Links                                                                                                                                                                                               |
 | --- | --------------------------------------------------------------------------------------------------------------------------- | ---- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 1 | **ChartFI: Benchmarking Faithfulness and Insightfulness of Chart Descriptions from Multimodal Large Language Models** | 2026 | [Paper](https://arxiv.org/abs/2605.23694) [Code](https://github.com/wangfen01/ChartFI) |
+| 1 | **ChartVerse: Scaling Chart Reasoning via Reliable Programmatic Synthesis from Scratch** | 2026 | [Paper](https://aclanthology.org/2026.acl-long.344/) [Code](https://github.com/starriver030515/ChartVerse) |
 | 2 | **Multimodal Data Comprehension: Understanding How Visual-Textual Chains of Information Influence Data Interpretation** | 2026 | [Paper](https://arxiv.org/abs/2607.23489) |
 | 3 | **Chartographer: Counterfactual Chart Generation for Evaluating Vision-Language Models** | 2026 | [Paper](https://arxiv.org/abs/2605.27311) [Code](https://github.com/compling-wat/Chartographer) |
 | 4 | **From Benchmarks to Real-World Use: Evaluating the Robustness of Vision-Language Models for Chart Understanding** | 2026 | [Paper](https://aclanthology.org/2026.emnlp-industry.165/) |

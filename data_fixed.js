@@ -2679,22 +2679,22 @@ const papers = [
     }
   },
   {
-    "title": "ChartFI: Benchmarking Faithfulness and Insightfulness of Chart Descriptions from Multimodal Large Language Models",
-    "image": "small.im/ChartFI Benchmarking Faithfulness and Insightfulness of Chart Descriptions from Multimodal Large Language Models.png",
+    "title": "ChartVerse: Scaling Chart Reasoning via Reliable Programmatic Synthesis from Scratch",
+    "image": "small.im/ChartVerse Scaling Chart Reasoning via Reliable Programmatic Synthesis from Scratch.png",
     "year": "2026",
-    "keywords": "Chart Description, Evaluation Metric, Benchmark, Multimodal Large Language Models, Faithfulness, Insightfulness",
-    "abstract": "Chart descriptions are essential for accessibility, cross-modal retrieval, and assisting readers in extracting insights from complex visualizations. As multimodal large language models (MLLMs) are increasingly adopted for automated chart description generation, a critical question arises: how faithfully and insightfully do these models actually describe charts? Current benchmarks fall short on two fronts: existing datasets consist of simple, homogeneous charts paired with shallow, fact-enumerating descriptions; and prevailing metrics fail to capture the multi-faceted nature of description quality. To address these gaps, we present the Chart Faithfulness and Insightfulness Benchmark (ChartFI-Bench). We first summarize four dimensions that characterize high-quality chart descriptions: factual accuracy, salient feature emphasis, domain-informed guidance, and chart–text complementarity. Guided by these dimensions, we construct a high-quality benchmark comprising 896 chart–description pairs, which feature visually complex charts and semantically rich descriptions. Furthermore, we design four aligned evaluation metrics—Faithfulness, Coverage, Informativeness, and Acuity—to systematically assess the quality of descriptions across these dimensions. Experiments conducted on mainstream MLLMs demonstrate the effectiveness of the proposed framework and reveal common weaknesses among existing models.",
-    "code_link": "https://github.com/wangfen01/ChartFI",
-    "doi": "https://arxiv.org/abs/2605.23694",
+    "keywords": "Chart Reasoning, Vision-Language Models, Programmatic Data Synthesis, Rollout Posterior Entropy, Inverse Question Answering, Chain-of-Thought, Supervised Fine-Tuning, Reinforcement Learning",
+    "abstract": "Summary (paraphrased from the abstract): ChartVerse tackles the shortage of varied, trustworthy training examples for visual chart reasoning. Its synthesis workflow combines a chart generator with a question-answer construction process grounded in executable programs. Rollout Posterior Entropy estimates chart complexity from variation in repeated reconstructions, guiding a coder toward richer visual structures. For supervision, the framework computes answers from chart programs before constructing corresponding questions, then checks their consistency. Model failure rates help select challenging examples, while teacher-generated reasoning traces supply additional training signals. The resulting resources include ChartVerse-SFT-600K and ChartVerse-RL-40K. In the reported experiments, the trained 8B model exceeds its teacher and approaches the performance of a larger 32B reasoning model. The work shows how programmatic synthesis can jointly address visual diversity, task difficulty, and answer reliability when building chart-reasoning datasets.",
+    "code_link": "https://github.com/starriver030515/ChartVerse",
+    "doi": "https://aclanthology.org/2026.acl-long.344/",
     "categories": [
       "High-level Semantic Cognition"
     ],
-    "authors": "Fen Wang, Zekai Shao, Qiman Kang, Chunran Hu, Zhixuan Zhang, Lexu Xie, Chao Liu, Siming Chen",
+    "authors": "Zheng Liu, Honglin Lin, Xiaoyang Wang, Xin Gao, Yu Li, Mengzhang Cai, Yun Zhu, Zhanping Zhong, Qizhi Pei, Zhuoshi Pan, Xiaoran Shang, Conghui He, Bin Cui, Wentao Zhang, Lijun Wu",
     "source_id": 195,
     "figure_source": {
-      "url": "https://arxiv.org/pdf/2605.23694",
+      "url": "https://aclanthology.org/2026.acl-long.344.pdf",
       "page": 4,
-      "figure": 1
+      "figure": 2
     }
   },
   {
